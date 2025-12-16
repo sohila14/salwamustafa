@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Hacen Algeria';
+    src: url('HacenAlgeria.woff2') format('woff2'),
+        url('HacenAlgeria.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
